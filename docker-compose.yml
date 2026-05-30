@@ -49,6 +49,7 @@ services:
       - ./Resources/nginx/nginx.conf:/etc/nginx/nginx.conf:ro
       - ./Resources/nginx/ssl:/ssl:ro
       - graphql_cache:/tmp/cache
+      - /home/madmaxlgndklr/Git/Assets:/assets:ro
   graphql-engine:
     image: hasura/graphql-engine:v2.48.1
     ports:
